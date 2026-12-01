@@ -522,8 +522,8 @@ importers:
         specifier: ^1.12.5
         version: 1.12.5
       '@spectrum-web-components/picker':
-        specifier: ^1.12.5
-        version: 1.12.5
+        specifier: ^1.12.6
+        version: 1.12.6
       '@spectrum-web-components/popover':
         specifier: ^1.12.5
         version: 1.12.5
@@ -696,8 +696,8 @@ importers:
         specifier: ^1.12.5
         version: 1.12.5
       '@spectrum-web-components/picker':
-        specifier: ^1.12.5
-        version: 1.12.5
+        specifier: ^1.12.6
+        version: 1.12.6
       '@spectrum-web-components/popover':
         specifier: ^1.12.5
         version: 1.12.5
@@ -2774,6 +2774,9 @@ packages:
   '@spectrum-web-components/action-button@1.12.5':
     resolution: {integrity: sha512-GwBF2h5rsm4I9WgSgikt4dA5q5Zysd4jKMqMeXQkYagsMWHIUS5h0GRlDR8f+opSmtjPK4lDyzAZmuDwOMduiA==}
 
+  '@spectrum-web-components/action-button@1.12.6':
+    resolution: {integrity: sha512-GW0MPcXYbCPm/cJxUdAENy7SJbgJQHqdEFGUDVnGVCFkCEDUmBhJP6UCQfZs6aTWbVsk/k8FR9BcYSB+C2uzUA==}
+
   '@spectrum-web-components/action-group@1.12.5':
     resolution: {integrity: sha512-snDrcLuYIA2g7lG/9QabjSTyyuMSoXnhZIi8NrSqHKiMiMyXZjqE4MHPSA0aMSQ+SjOW/6qKBvjJVMf8i8KJ5A==}
 
@@ -2798,6 +2801,9 @@ packages:
   '@spectrum-web-components/base@1.12.5':
     resolution: {integrity: sha512-TMuLaJ9Gy8BtA4tosUCQxVgUGUNnO/U3SjwP1Ntb4xp6HsP/zxvabN+T2djIS+EepNh2cvBITfiReDj6s6MeVA==}
 
+  '@spectrum-web-components/base@1.12.6':
+    resolution: {integrity: sha512-m9mlaj2ZkJ2LDHk3w9eQRL9CPAKSE2V7N+ndf1GUyOC8NWUICd9OE+rAgi+4ioN0+l8W2v4Xs62S9RZdilnlgQ==}
+
   '@spectrum-web-components/breadcrumbs@1.12.5':
     resolution: {integrity: sha512-JMPKevPkaINNWxrIio85CMnha2sT1e3w/+eZr+yo8ok2PfE3XqvNqDKd8FLnFbThEyjeKFRDGEcCynTR/ndksw==}
 
@@ -2810,6 +2816,9 @@ packages:
   '@spectrum-web-components/button@1.12.5':
     resolution: {integrity: sha512-Sl+fXwRmP6Nkxvk/+Mp2+uYcXZNHha+fEnhR4ZEK7YCnxx7wAggTRL6sqnjesxsYJ/RXFUMrLHcnChLI6xV4UQ==}
 
+  '@spectrum-web-components/button@1.12.6':
+    resolution: {integrity: sha512-EIylOPleVpRjqTcG1/V1mq6sRvpzSU5ki2hq/LhIEmxXAKTDrWq5sGr1HGkPsRrwxRmANF8x6czyDhlb1bQsvg==}
+
   '@spectrum-web-components/card@1.12.5':
     resolution: {integrity: sha512-xyL4JfMYbrnzfZBV8Xp+/vazBDgkfgNP7V5XBCGpTWT8va4nPjtQhq3nPzhYmo+SFYzKiA2MTaQt3TQRLDj17Q==}
 
@@ -2819,8 +2828,14 @@ packages:
   '@spectrum-web-components/clear-button@1.12.5':
     resolution: {integrity: sha512-FkWFAk6Gvw1Odoo+S8+hMHF2+e6C4rOcO6l4+CFhwLyaiLk09O0BUiz4DbTRVD13aX0tzM61yVoy4gkQ0xoKMg==}
 
+  '@spectrum-web-components/clear-button@1.12.6':
+    resolution: {integrity: sha512-9M7CvocoSuAa1aPkmVnrXdwdTyNv580yrD2EHW43LFBv6RT1HYVuMJjjTCtfeei2jEJvuZGAtUvTT1UPJQuBeQ==}
+
   '@spectrum-web-components/close-button@1.12.5':
     resolution: {integrity: sha512-x8+fUvl6YGZB4DebuerirotGob8+WgafFK13OZcmkZBaXRQ8tCSQWhtZDCOfdwSiwLDN2bGnk2hY3HbDXMGGWw==}
+
+  '@spectrum-web-components/close-button@1.12.6':
+    resolution: {integrity: sha512-WOVKYLOWMC6ST1OB170tBW2QtMyiPFdh+cOaZN+K2sxsD/JmOIQTtgR1QNHHzpM+oFZ3/KX0m3CvO2iGsf57hQ==}
 
   '@spectrum-web-components/coachmark@1.12.5':
     resolution: {integrity: sha512-mgX59hGpyhshQApFsYDR3pVbCwO2knVtZTTj4UWfqs1SzQqP+9lTWZaUMYxhj9WTTuEzfaJrp9Xu6XUlFm2s+Q==}
@@ -2855,6 +2870,9 @@ packages:
   '@spectrum-web-components/divider@1.12.5':
     resolution: {integrity: sha512-43XvsFYyhOIx/5L1KHVcUek68Tvry7Qaz3+Vj/9zt7WpRV0GsawnKBrNspdFBuIx+ROImgaJrrSGQuEi9Avxfw==}
 
+  '@spectrum-web-components/divider@1.12.6':
+    resolution: {integrity: sha512-BfoAKAof2C+n8jZ7Dcsq650zf9QK9Asfs2VFXZOVY3UvAGr2K6oJrCpTYtr4/DeYy8im0xW/OR5gcIewmpOu0g==}
+
   '@spectrum-web-components/dropzone@1.12.5':
     resolution: {integrity: sha512-WmiW573xjbc7yIxPuiFGNQOa0Y2JX0HM0r9rmtKa5kJYqVg2o/W4/DXUa2hUzZHQuW125xxHjSRqRqUYf1GNKQ==}
 
@@ -2863,6 +2881,9 @@ packages:
 
   '@spectrum-web-components/field-label@1.12.5':
     resolution: {integrity: sha512-KLKl2NT3NpXsfSQHki8xibb9BWTOK6UlLJDxdEJ/Lg7egbigko0CLnRqaabwX0UMiA21mJxBwuit4S/GEeyu3Q==}
+
+  '@spectrum-web-components/field-label@1.12.6':
+    resolution: {integrity: sha512-bmQ4kdqPzLX0CiG2VJyfGyzVJxfGIpbnCgO4ZV2fs+HDFAmbOkuLU4mSUKUIcRAHijV+pch7MXvGPRkPWEDX3A==}
 
   '@spectrum-web-components/grid@1.12.5':
     resolution: {integrity: sha512-heH0MU+cSUI4DU5IsuOUBUzmIhvfAm2pO6lKUXLoN0SQMTnLQmMTU1pgsEbxobZWCnyBTn1qNV15IgvHIa+9Tg==}
@@ -2873,17 +2894,29 @@ packages:
   '@spectrum-web-components/icon@1.12.5':
     resolution: {integrity: sha512-4sGKfAXigCeOqDHSRYGzn4TQRuzn0I6KeVoaaNbyx3kgrdnFxfr4FinaMzbAVzO1M/liEBrwwd1eHlaX/74Ong==}
 
+  '@spectrum-web-components/icon@1.12.6':
+    resolution: {integrity: sha512-VWC8N8QWEKjDMGY9wfGJwdjtqwwb7YxA63ZCuh54475SrsD7QqAowLCCSBPfTqsUbOnnhGT4GmVWbdwo5rZK/g==}
+
   '@spectrum-web-components/icons-ui@1.12.5':
     resolution: {integrity: sha512-Ji94apTo4sx0EYNPjpGObMiAV7FP0h+m7w5H555egbLnfYbcfzg0fuHlCSxhv1gnj6jFSXBQnYkG+rw8fpR+WQ==}
 
+  '@spectrum-web-components/icons-ui@1.12.6':
+    resolution: {integrity: sha512-vFL5wU9W+qWAUL/uZ/mu6uK/YHeghIS7sgBSfbZzP3lfn2e7b7ijZWIVigWdMt5ApQNCUCgAZX5vRt3e/9RsTg==}
+
   '@spectrum-web-components/icons-workflow@1.12.5':
     resolution: {integrity: sha512-kiCNcXgJ+4fdmChIgjpc1JJP1AalfxwLkoTRM1hjWpT6HZiDS2XpMevnhrlVSpGOmaUsKVpMKSbQJiJ2z6FAKg==}
+
+  '@spectrum-web-components/icons-workflow@1.12.6':
+    resolution: {integrity: sha512-UYIImx8iDvGXTK6gTNm2b2cHtxOzkzxWP5353OCJ3QoizIPfsiSE4ivt/tiMMYV4a7iU5AKHz/3QyQ2xmGSGLA==}
 
   '@spectrum-web-components/icons@1.12.5':
     resolution: {integrity: sha512-VIJ7JcbSLYA5GEeIDQveWm/nsTLH54JLXMCzyCs5++7UgqdcgiUR5rA2iPFgyXfCHPgH/rEFXibluf3fYrS8/Q==}
 
   '@spectrum-web-components/iconset@1.12.5':
     resolution: {integrity: sha512-NCZCgPd1AGYJijOevPVMltXsAQ2qYlj7QORj4vaUk9hg18oxqvoaCvlBwQh0F3pImRg4c5RVQ7DF5Ij0fs63tQ==}
+
+  '@spectrum-web-components/iconset@1.12.6':
+    resolution: {integrity: sha512-SLnlERujgUKOJd3nlN1ENM91WrMoKdIZZ+Tf5rQYZg0bQzf4rmMmOXYa+2mU1Bo29PXGRM7l3QUEP1NVq+Icww==}
 
   '@spectrum-web-components/illustrated-message@1.12.5':
     resolution: {integrity: sha512-nPLi+Dv8NkpyOGddqYkDA0SMu0uMQVfag71Yph1nMgBYZNiUxvmdIeQEg798C3Pk4LDYPddWOgShTyU9+zwJfA==}
@@ -2897,11 +2930,17 @@ packages:
   '@spectrum-web-components/menu@1.12.5':
     resolution: {integrity: sha512-2ixTQ4uH8R46+bgXMsnGebKYVLizOWjYg39A5PzNfwROczjKvh/YKDgfVXekT94SG/ONbaITuMYt2UL//N0Kig==}
 
+  '@spectrum-web-components/menu@1.12.6':
+    resolution: {integrity: sha512-4l6D58WTSHHiGXpMe+vzUJdL2WMfiY2PlZqb8SqCZzGAeYPFiVACbPPUWxiOD1p2vBP4gPnHqMW1Q4BbSmBiDw==}
+
   '@spectrum-web-components/meter@1.12.5':
     resolution: {integrity: sha512-kzbkIaO19seL4kLXIkZKLGtl95Hq/jHj0NeIkCSJc7sBUdSOzvMNbpN759yS5sgOOFr1qb2P+TwKi1dfsuwfwg==}
 
   '@spectrum-web-components/modal@1.12.5':
     resolution: {integrity: sha512-H9RVEcy8ClDE4jmgkwW/GMv5deKeZJBwH7nGXAnXXZz/PaSYaV7kqe5w30X49ZWiQKYRVYnsrUGdDbuHIHEvrg==}
+
+  '@spectrum-web-components/modal@1.12.6':
+    resolution: {integrity: sha512-Zjec/Y9ma/bDfauYF/aaoWPvP+JQsS+uCsJckjqF1RfP1YjzyVr01e/Ge3lJbRB+E0FIuHf9X9MrcenptgVq8w==}
 
   '@spectrum-web-components/number-field@1.12.5':
     resolution: {integrity: sha512-P8RBpsG/mgCMI2zw8OociErGlopwQXiDN8e4UGGJtDilx6KRyEXisa5mNqXeVwS0TRuZmquYg3owf7Gh+a7yRQ==}
@@ -2912,14 +2951,23 @@ packages:
   '@spectrum-web-components/overlay@1.12.5':
     resolution: {integrity: sha512-QAh2lOFG1ICOSiGuMQ4/0RQoxMUXa3Cmlf9s6GBtEWxwG3DOB6h+0SXSABnzu+5l/x8ioLWxqO53xTDM9gVb+w==}
 
+  '@spectrum-web-components/overlay@1.12.6':
+    resolution: {integrity: sha512-d/qVSkpNJ/nfbjDCVujg7yrYinniGmPr+lnCtIf2wN7v2Pe37BvFfB5AlGTVj/VWwM3AnmMrkXxW3PUqym8ovg==}
+
   '@spectrum-web-components/picker-button@1.12.5':
     resolution: {integrity: sha512-Ju4/WNSP1HMpjXfH+Ud+r7WiTvTZap/gIjNCffkU3XGiAQk1Vel8EuCrsny3IAkkdAmPjCGkYX/hXIBHY7TvIQ==}
 
   '@spectrum-web-components/picker@1.12.5':
     resolution: {integrity: sha512-mGkx8+J515Ccq4imFzgqIDchohwa7SHHXXhpXpcty3Jv8QbENbe7EeaIcg76PI/K6Whp3MYMeP6pudaDkdKGww==}
 
+  '@spectrum-web-components/picker@1.12.6':
+    resolution: {integrity: sha512-e7suDNc73Y3OdR+NLkN8JPrsGHrZFaY7Ck9Tu8KXBvX2WiwTLeVziulp9GL44Wn5k2+NkhjeD5Tj7EaWTZXHfw==}
+
   '@spectrum-web-components/popover@1.12.5':
     resolution: {integrity: sha512-lHDcYsANg27HAJGjXyRFjZeabLLXC+LHF4isI7NSrNvxK6hrHyQpXK++s7/nKiR4hbEGBbmmfFBhZOC980k7Iw==}
+
+  '@spectrum-web-components/popover@1.12.6':
+    resolution: {integrity: sha512-1G2z9/r0UK5ymgg8fsKN3D4uihWoh3g5H+yh4TNMIGvqAnyjex1eiPGVGG2c84AUknEehAfOshN2D5ykP0ahHw==}
 
   '@spectrum-web-components/progress-bar@1.12.5':
     resolution: {integrity: sha512-Y9Kljhy5+Z8WjWR3iRF+gWd0/wONGgUxBk4Tnc4O4HgtCi4Oxma2HCO6cxjfDm70M8vd26gwkJ3Ol1+7cyZQrw==}
@@ -2927,17 +2975,26 @@ packages:
   '@spectrum-web-components/progress-circle@1.12.5':
     resolution: {integrity: sha512-5nc0ol9GxP0kgJgPADXAbWrT4gmJjzP6UNSWQ1B/QrNV0ppR/Zi/yFznKINQURhR1ESUnnMln3X3X+1IYPGgtA==}
 
+  '@spectrum-web-components/progress-circle@1.12.6':
+    resolution: {integrity: sha512-obnua4rlco73v/pyciOS+ir4BxZaHx99c7ZrNi8VVhFrq4J8O0op76zgp2jgiDFwCVXEOZF1Jt3Li5PZNztKuw==}
+
   '@spectrum-web-components/radio@1.12.5':
     resolution: {integrity: sha512-Cn+/wa8uV8MB/zkWXEBIjb4PfChea95uFMBqszgDOk2XMMW9UpjeH29YxKctMpv8i3fhnS2bGRK1DTP3JuaXdA==}
 
   '@spectrum-web-components/reactive-controllers@1.12.5':
     resolution: {integrity: sha512-54H+Qf0k1XEqPYoz235TD3l9B4/zj8/qrdDR+KNG5BdCawyGmh+NpnBZYPxFYIVo603PCB5ZCOMsaB74LuLeVw==}
 
+  '@spectrum-web-components/reactive-controllers@1.12.6':
+    resolution: {integrity: sha512-ThcL7mFJW1HOTTT9JvHLHkfGY/1uK3EEn9zjSJyO1ZVIDflmwtJW+JmdXALPo6fTHTBF70KIht9IV3B52uj0lg==}
+
   '@spectrum-web-components/search@1.12.5':
     resolution: {integrity: sha512-MTiCqdOs+PWhdIy6bp9coDCH/bU7Bxo7toDQnblGGgNiw+owQGoxdvI5RUdTVxU9vi+ze9HTGp1AUqWKC56i1w==}
 
   '@spectrum-web-components/shared@1.12.5':
     resolution: {integrity: sha512-uj3q0miZLc+3C6M9EvzB2kkWRw/ta7YD33tER+T4+fD2PhtYq0U2MDspVzpduEYxFvpcTZXsLBNH38XJ3P3E3g==}
+
+  '@spectrum-web-components/shared@1.12.6':
+    resolution: {integrity: sha512-2eioMeOaohFoTIYG5UIPNLAMca+0+INvfO4XeiNIxJvXuWlxTgwoJaBROS7DE9qtRBDEjUbRpDmwrMRXYf3dsw==}
 
   '@spectrum-web-components/sidenav@1.12.5':
     resolution: {integrity: sha512-GFd2VtwXq+P9mP6FN9EbJ8aoV0OpaqLr/vC5mPCNTqIiosEpw/HLJx/7U4KoqjS/bv50YRplwPILusgOW3oUeQ==}
@@ -2953,6 +3010,9 @@ packages:
 
   '@spectrum-web-components/styles@1.12.5':
     resolution: {integrity: sha512-L7Pn1A4DtiGFYR+tmM0BDaJ1yYPFFEVJQwbcqsfeTRe5nF2f54s42mBc8osIeDWTFIMKgmLn2o5SFRL/0HtIRQ==}
+
+  '@spectrum-web-components/styles@1.12.6':
+    resolution: {integrity: sha512-k9X7h0MBr6jR94Z+H59E48n1MPgO6TrWuNxJolEhCJ6RQF2lmOlneGAJaCAnQcWzhBpx9HQsPdg7Ewzc0sqgMw==}
 
   '@spectrum-web-components/swatch@1.12.5':
     resolution: {integrity: sha512-JBYqLVxImwTOxzHU3xSAymwU7yu2ngov2fRDwHzTwfVjmexDHYzjRu4dqjXZB9Jyk5dBEzyFGGiob7BCNZygkw==}
@@ -2975,6 +3035,9 @@ packages:
   '@spectrum-web-components/theme@1.12.5':
     resolution: {integrity: sha512-cntA9Aki8rb/o1ahQLAnQY/UiDMtN/Bbi3ft02KCSWg6wpIjWLdZZ0jJoytlOQqR8y9YeH12+1zWpNzBkZREaQ==}
 
+  '@spectrum-web-components/theme@1.12.6':
+    resolution: {integrity: sha512-h1PVA1p5e/VrqX9xkqgeZXOiuI/m0232GqgyUAVn1541nN6VoudSpwHsUKs2np6V9UA0Yhcy31cHiOPj1Td5Ow==}
+
   '@spectrum-web-components/thumbnail@1.12.5':
     resolution: {integrity: sha512-iGokKnakTDmob7CEeSndFq6Zl/ZZarqdzBm6EPnakh7IRZ2JsQ+rzAjVxPnafuVWcr7y/YqSeyFTFS8vTNTGJg==}
 
@@ -2984,17 +3047,26 @@ packages:
   '@spectrum-web-components/tooltip@1.12.5':
     resolution: {integrity: sha512-sw8WNg2b0vdLOoye1Rbv6RrXfB8AjR9xKectpOZROlprrNaaz382pH29IkMI49AtimbVmuHeGfrcMTVFeLuMmg==}
 
+  '@spectrum-web-components/tooltip@1.12.6':
+    resolution: {integrity: sha512-ScZ4wZ+S7KCFBSXuX1Ct4vr5O/Dtc8BMUXWKP087fColno+gMWmAR/7IiNDHTZAX6Et1AByI5Z2WsPyGtBe9mQ==}
+
   '@spectrum-web-components/top-nav@1.12.5':
     resolution: {integrity: sha512-gzGf67jTKfcBDoitdEvXA0UfWZLVmHo6VrpgUF3U6p0LUHSj7IBViuAEyedbf3EJLO6ipvopzF/hX1wIsysCJg==}
 
   '@spectrum-web-components/tray@1.12.5':
     resolution: {integrity: sha512-jmROBr4BsMN0qm/O6jL1wf0yBY83AvskIcTGqWNPZA00pPdup2JM8bdmADSzh3Dora4JhKiKHL8L9F5yboVgAA==}
 
+  '@spectrum-web-components/tray@1.12.6':
+    resolution: {integrity: sha512-dOJj3iMFb6a8sbX7fzo6uCptozijgMtdaLJJHr8LfKDh/ajf5IECi3dstFyalMsRJC/rN5K+Nwvn5Hq3q/9uUA==}
+
   '@spectrum-web-components/truncated@1.12.5':
     resolution: {integrity: sha512-0fU/VAvI3APQR3YlsoR+xnG+hi2b6Btd49RC/I4Z68gbO9Bf8zbk5gDdSqXM2yvrRAo1gowZcNslxAe9PByozQ==}
 
   '@spectrum-web-components/underlay@1.12.5':
     resolution: {integrity: sha512-nnw5vRKWvGq42hB4UX/xwxnno/hxhUzrlHV1r6Pwek2WhOEcNeb1Ikrdqb4aEtT5PwzAbhA1lLiUL+Z2JIG3Cw==}
+
+  '@spectrum-web-components/underlay@1.12.6':
+    resolution: {integrity: sha512-8JKHEkjE1Lb6tTJzoCJFKl04e9TqlVOuQGysdQ7Xh/ZWrSGMYvT2W3K3Uj09xDfT26AXON2wwdogupJ2ubBbcw==}
 
   '@speed-highlight/core@1.2.24':
     resolution: {integrity: sha512-qeW2e1l78afw8VhRPfPQ1Gjj+KU5XFQ/OFV5ti6eTa9bruO7mJyZtA4vw0ofqmA3tKCkROE9xLk3VZoeRc98nw==}
@@ -5611,6 +5683,14 @@ snapshots:
       '@spectrum-web-components/icons-ui': 1.12.5
       '@spectrum-web-components/shared': 1.12.5
 
+  '@spectrum-web-components/action-button@1.12.6':
+    dependencies:
+      '@spectrum-web-components/base': 1.12.6
+      '@spectrum-web-components/button': 1.12.6
+      '@spectrum-web-components/icon': 1.12.6
+      '@spectrum-web-components/icons-ui': 1.12.6
+      '@spectrum-web-components/shared': 1.12.6
+
   '@spectrum-web-components/action-group@1.12.5':
     dependencies:
       '@lit-labs/observers': 2.0.2
@@ -5666,6 +5746,10 @@ snapshots:
       '@spectrum-web-components/shared': 1.12.5
 
   '@spectrum-web-components/base@1.12.5':
+    dependencies:
+      lit: 3.3.3
+
+  '@spectrum-web-components/base@1.12.6':
     dependencies:
       lit: 3.3.3
 
@@ -5774,6 +5858,17 @@ snapshots:
       '@spectrum-web-components/reactive-controllers': 1.12.5
       '@spectrum-web-components/shared': 1.12.5
 
+  '@spectrum-web-components/button@1.12.6':
+    dependencies:
+      '@spectrum-web-components/base': 1.12.6
+      '@spectrum-web-components/clear-button': 1.12.6
+      '@spectrum-web-components/close-button': 1.12.6
+      '@spectrum-web-components/icon': 1.12.6
+      '@spectrum-web-components/icons-ui': 1.12.6
+      '@spectrum-web-components/progress-circle': 1.12.6
+      '@spectrum-web-components/reactive-controllers': 1.12.6
+      '@spectrum-web-components/shared': 1.12.6
+
   '@spectrum-web-components/card@1.12.5':
     dependencies:
       '@spectrum-web-components/asset': 1.12.5
@@ -5796,9 +5891,17 @@ snapshots:
     dependencies:
       '@spectrum-web-components/base': 1.12.5
 
+  '@spectrum-web-components/clear-button@1.12.6':
+    dependencies:
+      '@spectrum-web-components/base': 1.12.6
+
   '@spectrum-web-components/close-button@1.12.5':
     dependencies:
       '@spectrum-web-components/base': 1.12.5
+
+  '@spectrum-web-components/close-button@1.12.6':
+    dependencies:
+      '@spectrum-web-components/base': 1.12.6
 
   '@spectrum-web-components/coachmark@1.12.5':
     dependencies:
@@ -5893,6 +5996,10 @@ snapshots:
     dependencies:
       '@spectrum-web-components/base': 1.12.5
 
+  '@spectrum-web-components/divider@1.12.6':
+    dependencies:
+      '@spectrum-web-components/base': 1.12.6
+
   '@spectrum-web-components/dropzone@1.12.5':
     dependencies:
       '@spectrum-web-components/base': 1.12.5
@@ -5909,6 +6016,14 @@ snapshots:
       '@spectrum-web-components/icons-ui': 1.12.5
       '@spectrum-web-components/reactive-controllers': 1.12.5
       '@spectrum-web-components/shared': 1.12.5
+
+  '@spectrum-web-components/field-label@1.12.6':
+    dependencies:
+      '@spectrum-web-components/base': 1.12.6
+      '@spectrum-web-components/icon': 1.12.6
+      '@spectrum-web-components/icons-ui': 1.12.6
+      '@spectrum-web-components/reactive-controllers': 1.12.6
+      '@spectrum-web-components/shared': 1.12.6
 
   '@spectrum-web-components/grid@1.12.5':
     dependencies:
@@ -5930,16 +6045,33 @@ snapshots:
       '@spectrum-web-components/iconset': 1.12.5
       '@spectrum-web-components/reactive-controllers': 1.12.5
 
+  '@spectrum-web-components/icon@1.12.6':
+    dependencies:
+      '@spectrum-web-components/base': 1.12.6
+      '@spectrum-web-components/iconset': 1.12.6
+      '@spectrum-web-components/reactive-controllers': 1.12.6
+
   '@spectrum-web-components/icons-ui@1.12.5':
     dependencies:
       '@spectrum-web-components/base': 1.12.5
       '@spectrum-web-components/icon': 1.12.5
       '@spectrum-web-components/iconset': 1.12.5
 
+  '@spectrum-web-components/icons-ui@1.12.6':
+    dependencies:
+      '@spectrum-web-components/base': 1.12.6
+      '@spectrum-web-components/icon': 1.12.6
+      '@spectrum-web-components/iconset': 1.12.6
+
   '@spectrum-web-components/icons-workflow@1.12.5':
     dependencies:
       '@spectrum-web-components/base': 1.12.5
       '@spectrum-web-components/icon': 1.12.5
+
+  '@spectrum-web-components/icons-workflow@1.12.6':
+    dependencies:
+      '@spectrum-web-components/base': 1.12.6
+      '@spectrum-web-components/icon': 1.12.6
 
   '@spectrum-web-components/icons@1.12.5':
     dependencies:
@@ -5949,6 +6081,10 @@ snapshots:
   '@spectrum-web-components/iconset@1.12.5':
     dependencies:
       '@spectrum-web-components/base': 1.12.5
+
+  '@spectrum-web-components/iconset@1.12.6':
+    dependencies:
+      '@spectrum-web-components/base': 1.12.6
 
   '@spectrum-web-components/illustrated-message@1.12.5':
     dependencies:
@@ -5978,6 +6114,19 @@ snapshots:
       '@spectrum-web-components/reactive-controllers': 1.12.5
       '@spectrum-web-components/shared': 1.12.5
 
+  '@spectrum-web-components/menu@1.12.6':
+    dependencies:
+      '@lit-labs/observers': 2.0.2
+      '@spectrum-web-components/action-button': 1.12.6
+      '@spectrum-web-components/base': 1.12.6
+      '@spectrum-web-components/divider': 1.12.6
+      '@spectrum-web-components/icon': 1.12.6
+      '@spectrum-web-components/icons-ui': 1.12.6
+      '@spectrum-web-components/overlay': 1.12.6
+      '@spectrum-web-components/popover': 1.12.6
+      '@spectrum-web-components/reactive-controllers': 1.12.6
+      '@spectrum-web-components/shared': 1.12.6
+
   '@spectrum-web-components/meter@1.12.5':
     dependencies:
       '@spectrum-web-components/base': 1.12.5
@@ -5988,6 +6137,10 @@ snapshots:
   '@spectrum-web-components/modal@1.12.5':
     dependencies:
       '@spectrum-web-components/base': 1.12.5
+
+  '@spectrum-web-components/modal@1.12.6':
+    dependencies:
+      '@spectrum-web-components/base': 1.12.6
 
   '@spectrum-web-components/number-field@1.12.5':
     dependencies:
@@ -6015,6 +6168,17 @@ snapshots:
       '@spectrum-web-components/theme': 1.12.5
       focus-trap: 7.6.5
 
+  '@spectrum-web-components/overlay@1.12.6':
+    dependencies:
+      '@floating-ui/dom': 1.7.4
+      '@floating-ui/utils': 0.2.10
+      '@spectrum-web-components/action-button': 1.12.6
+      '@spectrum-web-components/base': 1.12.6
+      '@spectrum-web-components/reactive-controllers': 1.12.6
+      '@spectrum-web-components/shared': 1.12.6
+      '@spectrum-web-components/theme': 1.12.6
+      focus-trap: 7.6.5
+
   '@spectrum-web-components/picker-button@1.12.5':
     dependencies:
       '@spectrum-web-components/base': 1.12.5
@@ -6040,10 +6204,32 @@ snapshots:
       '@spectrum-web-components/tooltip': 1.12.5
       '@spectrum-web-components/tray': 1.12.5
 
+  '@spectrum-web-components/picker@1.12.6':
+    dependencies:
+      '@spectrum-web-components/base': 1.12.6
+      '@spectrum-web-components/button': 1.12.6
+      '@spectrum-web-components/field-label': 1.12.6
+      '@spectrum-web-components/icon': 1.12.6
+      '@spectrum-web-components/icons-ui': 1.12.6
+      '@spectrum-web-components/icons-workflow': 1.12.6
+      '@spectrum-web-components/menu': 1.12.6
+      '@spectrum-web-components/overlay': 1.12.6
+      '@spectrum-web-components/popover': 1.12.6
+      '@spectrum-web-components/progress-circle': 1.12.6
+      '@spectrum-web-components/reactive-controllers': 1.12.6
+      '@spectrum-web-components/shared': 1.12.6
+      '@spectrum-web-components/tooltip': 1.12.6
+      '@spectrum-web-components/tray': 1.12.6
+
   '@spectrum-web-components/popover@1.12.5':
     dependencies:
       '@spectrum-web-components/base': 1.12.5
       '@spectrum-web-components/overlay': 1.12.5
+
+  '@spectrum-web-components/popover@1.12.6':
+    dependencies:
+      '@spectrum-web-components/base': 1.12.6
+      '@spectrum-web-components/overlay': 1.12.6
 
   '@spectrum-web-components/progress-bar@1.12.5':
     dependencies:
@@ -6057,6 +6243,12 @@ snapshots:
       '@spectrum-web-components/base': 1.12.5
       '@spectrum-web-components/reactive-controllers': 1.12.5
       '@spectrum-web-components/shared': 1.12.5
+
+  '@spectrum-web-components/progress-circle@1.12.6':
+    dependencies:
+      '@spectrum-web-components/base': 1.12.6
+      '@spectrum-web-components/reactive-controllers': 1.12.6
+      '@spectrum-web-components/shared': 1.12.6
 
   '@spectrum-web-components/radio@1.12.5':
     dependencies:
@@ -6072,6 +6264,12 @@ snapshots:
       colorjs.io: 0.5.2
       lit: 3.3.3
 
+  '@spectrum-web-components/reactive-controllers@1.12.6':
+    dependencies:
+      '@spectrum-web-components/progress-circle': 1.12.6
+      colorjs.io: 0.5.2
+      lit: 3.3.3
+
   '@spectrum-web-components/search@1.12.5':
     dependencies:
       '@spectrum-web-components/base': 1.12.5
@@ -6084,6 +6282,12 @@ snapshots:
     dependencies:
       '@lit-labs/observers': 2.0.2
       '@spectrum-web-components/base': 1.12.5
+      focus-visible: 5.2.1
+
+  '@spectrum-web-components/shared@1.12.6':
+    dependencies:
+      '@lit-labs/observers': 2.0.2
+      '@spectrum-web-components/base': 1.12.6
       focus-visible: 5.2.1
 
   '@spectrum-web-components/sidenav@1.12.5':
@@ -6115,6 +6319,11 @@ snapshots:
   '@spectrum-web-components/styles@1.12.5':
     dependencies:
       '@spectrum-web-components/base': 1.12.5
+      lit: 3.3.3
+
+  '@spectrum-web-components/styles@1.12.6':
+    dependencies:
+      '@spectrum-web-components/base': 1.12.6
       lit: 3.3.3
 
   '@spectrum-web-components/swatch@1.12.5':
@@ -6174,6 +6383,11 @@ snapshots:
       '@spectrum-web-components/base': 1.12.5
       '@spectrum-web-components/styles': 1.12.5
 
+  '@spectrum-web-components/theme@1.12.6':
+    dependencies:
+      '@spectrum-web-components/base': 1.12.6
+      '@spectrum-web-components/styles': 1.12.6
+
   '@spectrum-web-components/thumbnail@1.12.5':
     dependencies:
       '@spectrum-web-components/base': 1.12.5
@@ -6194,6 +6408,13 @@ snapshots:
       '@spectrum-web-components/reactive-controllers': 1.12.5
       '@spectrum-web-components/shared': 1.12.5
 
+  '@spectrum-web-components/tooltip@1.12.6':
+    dependencies:
+      '@spectrum-web-components/base': 1.12.6
+      '@spectrum-web-components/overlay': 1.12.6
+      '@spectrum-web-components/reactive-controllers': 1.12.6
+      '@spectrum-web-components/shared': 1.12.6
+
   '@spectrum-web-components/top-nav@1.12.5':
     dependencies:
       '@lit-labs/observers': 2.0.2
@@ -6209,6 +6430,14 @@ snapshots:
       '@spectrum-web-components/shared': 1.12.5
       '@spectrum-web-components/underlay': 1.12.5
 
+  '@spectrum-web-components/tray@1.12.6':
+    dependencies:
+      '@spectrum-web-components/base': 1.12.6
+      '@spectrum-web-components/modal': 1.12.6
+      '@spectrum-web-components/reactive-controllers': 1.12.6
+      '@spectrum-web-components/shared': 1.12.6
+      '@spectrum-web-components/underlay': 1.12.6
+
   '@spectrum-web-components/truncated@1.12.5':
     dependencies:
       '@spectrum-web-components/base': 1.12.5
@@ -6219,6 +6448,10 @@ snapshots:
   '@spectrum-web-components/underlay@1.12.5':
     dependencies:
       '@spectrum-web-components/base': 1.12.5
+
+  '@spectrum-web-components/underlay@1.12.6':
+    dependencies:
+      '@spectrum-web-components/base': 1.12.6
 
   '@speed-highlight/core@1.2.24': {}
 
