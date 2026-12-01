@@ -95,7 +95,7 @@
     "@lit-labs/ssr-dom-shim": "^1.6.0",
     "@lit/reactive-element": "^2.1.2",
     "@material/web": "^2.5.0",
-    "@momentum-design/components": "^0.142.5",
+    "@momentum-design/components": "^0.144.5",
     "@spectrum-web-components/action-button": "^1.12.5",
     "@spectrum-web-components/action-group": "^1.12.5",
     "@spectrum-web-components/badge": "^1.12.5",
