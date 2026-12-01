@@ -177,8 +177,8 @@ importers:
         specifier: ^2.3.5
         version: 2.3.5
       '@momentum-design/components':
-        specifier: ^0.142.5
-        version: 0.142.5(@types/react@19.3.0)
+        specifier: ^0.144.5
+        version: 0.144.5(@types/react@19.3.0)
       '@rollup/pluginutils':
         specifier: ^5.5.1
         version: 5.5.1
@@ -486,8 +486,8 @@ importers:
         specifier: ^2.5.0
         version: 2.5.0
       '@momentum-design/components':
-        specifier: ^0.142.5
-        version: 0.142.5(@types/react@19.3.0)
+        specifier: ^0.144.5
+        version: 0.144.5(@types/react@19.3.0)
       '@spectrum-web-components/action-button':
         specifier: ^1.12.5
         version: 1.12.5
@@ -660,8 +660,8 @@ importers:
         specifier: ^2.5.0
         version: 2.5.0
       '@momentum-design/components':
-        specifier: ^0.142.5
-        version: 0.142.5(@types/react@19.3.0)
+        specifier: ^0.144.5
+        version: 0.144.5(@types/react@19.3.0)
       '@spectrum-web-components/action-button':
         specifier: ^1.12.5
         version: 1.12.5
@@ -859,8 +859,8 @@ importers:
         specifier: ^2.5.0
         version: 2.5.0
       '@momentum-design/components':
-        specifier: ^0.142.5
-        version: 0.142.5(@types/react@19.3.0)
+        specifier: ^0.144.5
+        version: 0.144.5(@types/react@19.3.0)
       '@spectrum-web-components/bundle':
         specifier: ^1.12.5
         version: 1.12.5
@@ -2201,8 +2201,8 @@ packages:
   '@momentum-design/brand-visuals@0.40.1':
     resolution: {integrity: sha512-dwoyOzNKkV1kyHfmnHz6DTLqyHfAOoi6NMhwD9pzmsSoTnrfAWwcTUbeV0/P6o0SUyFHlQyFw+c5cPk4tL180A==}
 
-  '@momentum-design/components@0.142.5':
-    resolution: {integrity: sha512-EOG08yiyhQhLEH0JDPBwuRdAAhn1L0NXFPKGUPkCxHYqSkepml193vcccLMcla0fa6UgerpEa6XCw0me5v9FMw==}
+  '@momentum-design/components@0.144.5':
+    resolution: {integrity: sha512-9dD3f4RchlShS+1nqHf7crxFm7gcmmkMZbj74Ems9uKnwwOhlLJZQyp+mDeppp2ivZd1WPGr2U7MWV5XrCEhsQ==}
     engines: {node: '>=24.0.0', npm: '>=8.0.0'}
 
   '@momentum-design/fonts@0.2.6':
@@ -5128,7 +5128,7 @@ snapshots:
 
   '@momentum-design/brand-visuals@0.40.1': {}
 
-  '@momentum-design/components@0.142.5(@types/react@19.3.0)':
+  '@momentum-design/components@0.144.5(@types/react@19.3.0)':
     dependencies:
       '@floating-ui/dom': 1.8.0
       '@lit/context': 1.1.6

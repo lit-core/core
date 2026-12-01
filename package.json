@@ -72,7 +72,7 @@
     "@biomejs/biome": "^2.6.4",
     "@cloudflare/vite-plugin": "^1.66.0",
     "@jridgewell/remapping": "^2.3.5",
-    "@momentum-design/components": "^0.142.5",
+    "@momentum-design/components": "^0.144.5",
     "@rollup/pluginutils": "^5.5.1",
     "@tailwindcss/vite": "^4.3.3",
     "@types/node": "^26.6.6",
