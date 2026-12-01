@@ -96,7 +96,7 @@
     "@lit/reactive-element": "^2.1.2",
     "@material/web": "^2.5.0",
     "@momentum-design/components": "^0.142.5",
-    "@spectrum-web-components/action-button": "^1.12.5",
+    "@spectrum-web-components/action-button": "^1.12.6",
     "@spectrum-web-components/action-group": "^1.12.5",
     "@spectrum-web-components/badge": "^1.12.5",
     "@spectrum-web-components/bundle": "^1.12.5",
