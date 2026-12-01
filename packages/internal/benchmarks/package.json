@@ -103,7 +103,7 @@
     "@spectrum-web-components/button": "^1.12.5",
     "@spectrum-web-components/card": "^1.12.5",
     "@spectrum-web-components/checkbox": "^1.12.5",
-    "@spectrum-web-components/dialog": "^1.12.5",
+    "@spectrum-web-components/dialog": "^1.12.6",
     "@spectrum-web-components/divider": "^1.12.5",
     "@spectrum-web-components/icon": "^1.12.5",
     "@spectrum-web-components/menu": "^1.12.5",
