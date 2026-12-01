@@ -606,8 +606,8 @@ importers:
         specifier: ^3.14.0
         version: 3.14.0(@floating-ui/utils@0.2.12)(@types/node@26.6.6)(@types/react@19.3.0)
       '@carbon/styles':
-        specifier: ^1.118.0
-        version: 1.118.0
+        specifier: ^1.120.0
+        version: 1.120.0
       '@carbon/web-components':
         specifier: ^2.66.0
         version: 2.66.0
@@ -1290,14 +1290,14 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@carbon/colors@11.61.0':
-    resolution: {integrity: sha512-pEDtZ0jPGyjbxcnzBxFCIB05oIJSbfT2E+z9TY+txqRfHmXe+QCEDD4fQPaFkxq60ToJ7KWfCb/SjnhF5/aq8A==}
+  '@carbon/colors@11.62.0':
+    resolution: {integrity: sha512-xdOpneCuNgMDcH/38BLHmPpB4hDrMNf5+flYXGCI2KuMx+d4r6ByaKqpteaWnXzwu8CA4PBflUovoD0wTYBsHQ==}
 
-  '@carbon/feature-flags@1.11.0':
-    resolution: {integrity: sha512-HN8bzIwPubG53xSlOZGFcCghL3zspj/LzA+LOfkoLwpagYIpZsOddpvqmCpOh3JOumNb5Cxq9qmjJL9yEiVYNA==}
+  '@carbon/feature-flags@1.12.0':
+    resolution: {integrity: sha512-cJU8Qp6Q/THiXUCQvx20O4gq1ru5umijEPDLlaTda1CmrDxbGUnTOTVBoxNu2zzBKvADPlT3FzW6M2lvO76+0Q==}
 
-  '@carbon/grid@11.65.0':
-    resolution: {integrity: sha512-zuHs9oDYd/gMZQPKV0a/PNJXK/iaYmnMFqcwgbm4zYJ3MnD3kWgJKoqFSSPGuks8xKrg722exFYW4yDdwImIDQ==}
+  '@carbon/grid@11.66.0':
+    resolution: {integrity: sha512-yeNsn3dnxn8cVWsT7Vfj6bgbfMUzM7+ZRCtxYq+fMnTw3LeiFBUz6eVEh7LMhUoGf+zyz/njHn1NXKtdhGGglw==}
 
   '@carbon/icon-helpers@10.47.0':
     resolution: {integrity: sha512-vv2Wkuw7lYkYVKrn5ABzlZD+6ioAYwMuyKi2XPqYY3hrHYoL4CQUnuSFDhlj0DR2HHCB0L5MGRLxHLucx5cc7g==}
@@ -1305,26 +1305,26 @@ packages:
   '@carbon/icons@11.91.0':
     resolution: {integrity: sha512-XMFcuwdUHrrI+GK3ZB8TjueZoe2hD6ThCfMKT4ZO64aEvEYgqtpkQ+FvLs1KCWDysQbsMEnKdrheBx54vHTY4w==}
 
-  '@carbon/layout@11.62.0':
-    resolution: {integrity: sha512-MBXjxBkY9DNbdDmSPhPF5t+rBUJffxk/hlLlTawX901X84BFBKVtbCYy/UfFl5IytCN8mXXuCdOJ3rPOEwEX1Q==}
+  '@carbon/layout@11.63.0':
+    resolution: {integrity: sha512-crAS//pE8xmRZmz4ecx96UUScTfaipVYJNR5qOaku5PoJRjiYvqn8CY5Dmd087bjurO4pt/H33V6dv9qBnqzQg==}
 
-  '@carbon/motion@11.55.0':
-    resolution: {integrity: sha512-jBjLagm+DvFPcVpZUYuS+lY3FkZWolA69apKe+Oh8Ezulm3Q1DQMkG9Ky+VOa0rptgFTnafP6L6y8vmZ3LJa5g==}
+  '@carbon/motion@11.57.0':
+    resolution: {integrity: sha512-SLZcF3L+7h4BBbmwm/+AuTvVo5r0Jjjpw/lUY5YzStfLP7zM8DOPTCZuYWUji3N2uJVN4EKRTO+KwAl1fCDA0A==}
 
-  '@carbon/styles@1.118.0':
-    resolution: {integrity: sha512-/a5FktRWkAtrWmWMPO9tpc+GKX91dctdKXFL/pk02BJg47NZxhGCwFBJTDGeLvuEZnlkYaN5nUJXBi6vj4oKjQ==}
+  '@carbon/styles@1.120.0':
+    resolution: {integrity: sha512-cfMYo8CeBIJZwKaVIkRIBEli+giVbweZXrqDivTjWAmONZpq6uFQigNrGDRGSiJcnE9wh9A8JZ9UW1ahXabwGQ==}
     peerDependencies:
       sass: ^1.33.0
     peerDependenciesMeta:
       sass:
         optional: true
 
-  '@carbon/themes@11.84.0':
-    resolution: {integrity: sha512-SQI2Zq7bRC9+VOI6wPpoIt+k2nuzq47or76749h8xZTkjIYVMPKUh4OtUYI0+VZK3K4abeHCuUexQSqoAb54Gg==}
+  '@carbon/themes@11.86.0':
+    resolution: {integrity: sha512-hqoDEfhAhrtoVgjmsRCaIvTJ8CDdvAm4iwnA1g8LftcB1ik4IazH5NucY1f6Ttoran4obpjUTRNtOxQVAZhK1Q==}
     engines: {node: '>=22'}
 
-  '@carbon/type@11.70.0':
-    resolution: {integrity: sha512-cmxwwhlVD/8L/J6k1N4/U6AhNldrpLynCQ4+Z7wSeGO6Ki0wE1Iczza8PAPa2eMoIw7frzk1q8jrwnI0zHBftw==}
+  '@carbon/type@11.71.0':
+    resolution: {integrity: sha512-9HXTa7VWbACP9yrx4iK/OiNhW4D09KmFK0y414KNlET27ZsAoJHbyWict4HylTxnDWgUVGbd0JiCp2XDm9nwsg==}
 
   '@carbon/utilities@0.28.0':
     resolution: {integrity: sha512-I24KN06PLNAR1kGaixwVq3eJ0BkgC+KGV4wT1oNNAkP5197aIjPlUZrYLvhLOEXLBH0BLx7cUgFr8pRawkXYcw==}
@@ -4372,17 +4372,17 @@ snapshots:
   '@biomejs/cli-win32-x64@2.6.4':
     optional: true
 
-  '@carbon/colors@11.61.0':
+  '@carbon/colors@11.62.0':
     dependencies:
       '@ibm/telemetry-js': 1.12.0
 
-  '@carbon/feature-flags@1.11.0':
+  '@carbon/feature-flags@1.12.0':
     dependencies:
       '@ibm/telemetry-js': 1.12.0
 
-  '@carbon/grid@11.65.0':
+  '@carbon/grid@11.66.0':
     dependencies:
-      '@carbon/layout': 11.62.0
+      '@carbon/layout': 11.63.0
       '@ibm/telemetry-js': 1.12.0
 
   '@carbon/icon-helpers@10.47.0':
@@ -4393,23 +4393,23 @@ snapshots:
     dependencies:
       '@ibm/telemetry-js': 1.12.0
 
-  '@carbon/layout@11.62.0':
+  '@carbon/layout@11.63.0':
     dependencies:
       '@ibm/telemetry-js': 1.12.0
 
-  '@carbon/motion@11.55.0':
+  '@carbon/motion@11.57.0':
     dependencies:
       '@ibm/telemetry-js': 1.12.0
 
-  '@carbon/styles@1.118.0':
+  '@carbon/styles@1.120.0':
     dependencies:
-      '@carbon/colors': 11.61.0
-      '@carbon/feature-flags': 1.11.0
-      '@carbon/grid': 11.65.0
-      '@carbon/layout': 11.62.0
-      '@carbon/motion': 11.55.0
-      '@carbon/themes': 11.84.0
-      '@carbon/type': 11.70.0
+      '@carbon/colors': 11.62.0
+      '@carbon/feature-flags': 1.12.0
+      '@carbon/grid': 11.66.0
+      '@carbon/layout': 11.63.0
+      '@carbon/motion': 11.57.0
+      '@carbon/themes': 11.86.0
+      '@carbon/type': 11.71.0
       '@ibm/plex': 6.4.1
       '@ibm/plex-mono': 2.5.0
       '@ibm/plex-sans': 1.1.0
@@ -4421,18 +4421,18 @@ snapshots:
       '@ibm/plex-serif': 2.0.0
       '@ibm/telemetry-js': 1.12.0
 
-  '@carbon/themes@11.84.0':
+  '@carbon/themes@11.86.0':
     dependencies:
-      '@carbon/colors': 11.61.0
-      '@carbon/layout': 11.62.0
-      '@carbon/type': 11.70.0
+      '@carbon/colors': 11.62.0
+      '@carbon/layout': 11.63.0
+      '@carbon/type': 11.71.0
       '@ibm/telemetry-js': 1.12.0
       color: 4.2.3
 
-  '@carbon/type@11.70.0':
+  '@carbon/type@11.71.0':
     dependencies:
-      '@carbon/grid': 11.65.0
-      '@carbon/layout': 11.62.0
+      '@carbon/grid': 11.66.0
+      '@carbon/layout': 11.63.0
       '@ibm/telemetry-js': 1.12.0
 
   '@carbon/utilities@0.28.0':
@@ -4445,7 +4445,7 @@ snapshots:
     dependencies:
       '@carbon/icon-helpers': 10.47.0
       '@carbon/icons': 11.91.0
-      '@carbon/styles': 1.118.0
+      '@carbon/styles': 1.120.0
       '@carbon/utilities': 0.28.0
       '@floating-ui/dom': 1.8.0
       '@ibm/telemetry-js': 1.12.0
